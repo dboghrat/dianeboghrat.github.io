@@ -2,6 +2,8 @@
 ## **_Managing Director, Imageomics Institute & AI and Biodiversity Change Global Center_**
 [boghrat.1@osu.edu](mailto:boghrat.1@osu.edu)
 
+![Diane Boghrat](assets/Boghrat, Diane_headshot.jpg)
+
 ## Biography
 Diane Boghrat is Managing Director for two National Science Foundation (NSF) research entities, the HDR Imageomics Institute and the AI and Biodiversity Change Global Center. Leading the AI for Nature initiative at The Ohio State University, she also spearheads the operational strategy for the NSF FAIROS Award for AI-ready Ecology Data Infrastructure, where she organizes the cross-functional teams and workshops essential to advancing AI-ready infrastructure for ecology. Diane is a scholar-practitioner with nearly two decades of experience in the field of higher education as an operations specialist and project manager. She specializes in cultivating relationships and community engagement, strategically developing and implementing complex interdisciplinary research programs, and providing leadership and strategic direction to improve organizational structure and efficiency.
 
